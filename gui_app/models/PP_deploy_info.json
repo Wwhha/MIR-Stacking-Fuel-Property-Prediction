@@ -1,0 +1,22 @@
+{
+  "target": "PP",
+  "is_synthetic_demo": true,
+  "model_origin": "SYNTHETIC_DEMO_ONLY: trained exclusively on 60 purely mathematical Gaussian/Lorentzian synthetic spectra for software verification; contains ZERO confidential industrial fuel data.",
+  "selected_meta_learner": "MLP",
+  "base_model_order": [
+    "Ridge",
+    "Lasso",
+    "AdaBoost",
+    "LGBM",
+    "GPR",
+    "MLP",
+    "RFR",
+    "SVR",
+    "XGB",
+    "GBR"
+  ],
+  "n_base_models": 10,
+  "n_features": 50,
+  "n_synthetic_samples": 60,
+  "meta_scaling": "MinMaxScaler wrapped inside meta_model Pipeline"
+}

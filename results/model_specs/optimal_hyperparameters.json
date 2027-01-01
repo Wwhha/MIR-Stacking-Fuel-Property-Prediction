@@ -1,0 +1,206 @@
+{
+  "protocol": "Strict 5x5 Nested CV + 300-trial Optuna TPE (multivariate=True, group=True)",
+  "fixed_seeds": {
+    "outer_kfold": 42,
+    "level1_inner_kfold": "42 + outer_fold (final: 42)",
+    "level1_optuna_tpe": "1000 + outer_fold*100 + model_idx (final: 2000 + model_idx)",
+    "level2_inner_kfold": "142 + outer_fold (final: 142)",
+    "level2_optuna_tpe": "3000 + outer_fold*100 + model_idx (final: 4000 + model_idx)",
+    "estimator_refit": 42,
+    "shap_explainer": 42
+  },
+  "density": {
+    "selected_meta": "GPR",
+    "base_best_params": {
+      "Lasso": {
+        "lasso_alpha": 0.00012332680235387734,
+        "lasso_selection": "cyclic"
+      },
+      "SVR": {
+        "svr_C": 1.0373025007539987,
+        "svr_gamma": 0.05699902899617373,
+        "svr_epsilon": 0.0007910405586791409
+      },
+      "Ridge": {
+        "ridge_alpha": 0.36032211584572127,
+        "ridge_solver": "sparse_cg"
+      },
+      "LGBM": {
+        "lgb_num_leaves": 41,
+        "lgb_max_depth": 10,
+        "lgb_learning_rate": 0.09172758955287988,
+        "lgb_min_split_gain": 6.748662403704715e-05,
+        "lgb_min_child_samples": 9,
+        "lgb_min_child_weight": 0.00020886847995808252,
+        "lgb_subsample": 0.8169917150698015,
+        "lgb_subsample_freq": 5,
+        "lgb_colsample_bytree": 0.7435248587679666,
+        "lgb_reg_alpha": 0.012776201812941567,
+        "lgb_reg_lambda": 0.12888524735826662
+      },
+      "MLP": {
+        "num_layers": 1,
+        "layer_0": 12,
+        "mlp_alpha": 0.017389728302717733,
+        "mlp_activation": "relu",
+        "mlp_solver": "lbfgs"
+      },
+      "XGB": {
+        "xgb_learning_rate": 0.024682172484687983,
+        "xgb_gamma": 1.2503770897827743e-05,
+        "xgb_max_depth": 3,
+        "xgb_subsample": 0.6815169873355271,
+        "xgb_colsample_bytree": 0.7950850437401484,
+        "xgb_reg_lambda": 7.423073911086414,
+        "xgb_reg_alpha": 0.12723726690353399
+      },
+      "GPR": {
+        "kernel_1": "RBF",
+        "kernel_2": "RationalQuadratic",
+        "combination_method": "sum",
+        "gauss_alpha": 0.000274861225165847
+      },
+      "AdaBoost": {
+        "ada_learning_rate": 2.697224618481129,
+        "ada_loss": "exponential"
+      },
+      "RFR": {
+        "rf_max_depth": 10,
+        "rf_min_samples_split": 2,
+        "rf_samples_leaf": 1,
+        "rf_min_weight_fraction_leaf": 0.0165614319613216
+      },
+      "GBR": {
+        "gbdt_learning_rate": 0.028981801482126975,
+        "gbdt_max_depth": 5,
+        "gbdt_min_samples_split": 4,
+        "gbdt_min_samples_leaf": 4,
+        "gbdt_subsample": 0.9959648208826004,
+        "gbdt_min_weight_fraction_leaf": 0.17838248496613182,
+        "gbdt_alpha": 0.555357882440086
+      }
+    },
+    "meta_best_params": {
+      "Lasso": {
+        "lasso_alpha": 0.0006998062961236825,
+        "lasso_selection": "cyclic"
+      },
+      "SVR": {
+        "svr_C": 0.4276488871234504,
+        "svr_gamma": 0.5289888160755685,
+        "svr_epsilon": 0.0013397374510026737
+      },
+      "MLP": {
+        "num_layers": 3,
+        "layer_0": 3,
+        "layer_1": 7,
+        "layer_2": 11,
+        "mlp_alpha": 0.0004316089018699447,
+        "mlp_activation": "identity",
+        "mlp_solver": "lbfgs"
+      },
+      "GPR": {
+        "kernel_1": "RBF",
+        "kernel_2": "WhiteKernel",
+        "combination_method": "sum",
+        "gauss_alpha": 0.020975945381549375
+      }
+    }
+  },
+  "PP": {
+    "selected_meta": "MLP",
+    "base_best_params": {
+      "Ridge": {
+        "ridge_alpha": 2.999394689105695,
+        "ridge_solver": "sparse_cg"
+      },
+      "Lasso": {
+        "lasso_alpha": 0.12976661639484566,
+        "lasso_selection": "random"
+      },
+      "SVR": {
+        "svr_C": 18.449412615709733,
+        "svr_gamma": 0.0927740572978104,
+        "svr_epsilon": 0.00019996985949814617
+      },
+      "LGBM": {
+        "lgb_num_leaves": 45,
+        "lgb_max_depth": 7,
+        "lgb_learning_rate": 0.06049256794432693,
+        "lgb_min_split_gain": 0.04682380687890436,
+        "lgb_min_child_samples": 6,
+        "lgb_min_child_weight": 0.008446847099693011,
+        "lgb_subsample": 0.8518922044296503,
+        "lgb_subsample_freq": 2,
+        "lgb_colsample_bytree": 0.8735765815632217,
+        "lgb_reg_alpha": 0.30209552106116233,
+        "lgb_reg_lambda": 0.4197567317077913
+      },
+      "GPR": {
+        "kernel_1": "RationalQuadratic",
+        "kernel_2": "RationalQuadratic",
+        "combination_method": "sum",
+        "gauss_alpha": 1.623634688823932e-05
+      },
+      "XGB": {
+        "xgb_learning_rate": 0.07385035232080608,
+        "xgb_gamma": 0.035093791097143265,
+        "xgb_max_depth": 7,
+        "xgb_subsample": 0.23170642102505715,
+        "xgb_colsample_bytree": 0.8631519973049083,
+        "xgb_reg_lambda": 0.22070191987438648,
+        "xgb_reg_alpha": 0.21591957479010615
+      },
+      "RFR": {
+        "rf_max_depth": 26,
+        "rf_min_samples_split": 9,
+        "rf_samples_leaf": 5,
+        "rf_min_weight_fraction_leaf": 0.0050454149359098616
+      },
+      "AdaBoost": {
+        "ada_learning_rate": 2.174632609379856,
+        "ada_loss": "linear"
+      },
+      "MLP": {
+        "num_layers": 1,
+        "layer_0": 17,
+        "mlp_alpha": 0.9850012019047218,
+        "mlp_activation": "logistic",
+        "mlp_solver": "lbfgs"
+      },
+      "GBR": {
+        "gbdt_learning_rate": 0.01829154128113321,
+        "gbdt_max_depth": 8,
+        "gbdt_min_samples_split": 4,
+        "gbdt_min_samples_leaf": 4,
+        "gbdt_subsample": 0.282734655566487,
+        "gbdt_min_weight_fraction_leaf": 0.10474292633308979,
+        "gbdt_alpha": 0.6601027452096145
+      }
+    },
+    "meta_best_params": {
+      "Lasso": {
+        "lasso_alpha": 0.037562322612830726,
+        "lasso_selection": "cyclic"
+      },
+      "SVR": {
+        "svr_C": 808.554781144343,
+        "svr_gamma": 0.26222495995747236,
+        "svr_epsilon": 1.630635982121432e-05
+      },
+      "GPR": {
+        "kernel_1": "RBF",
+        "kernel_2": "Matern",
+        "combination_method": "sum",
+        "gauss_alpha": 0.06992981733132296
+      },
+      "MLP": {
+        "num_layers": 1,
+        "layer_0": 7,
+        "mlp_alpha": 0.086055907904361,
+        "mlp_activation": "logistic",
+        "mlp_solver": "lbfgs"
+      }
+    }
+  }
+}
