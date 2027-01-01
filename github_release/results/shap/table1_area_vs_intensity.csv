@@ -1,7 +1,0 @@
-Target,Meta_Learner,Area_Share_pct,Intensity_Share_pct
-density,GPR,55.21,44.79
-density,MLP,54.13,45.87
-density,SVR,51.86,48.14
-PP,GPR,52.49,47.51
-PP,MLP,54.45,45.55
-PP,SVR,67.38,32.62

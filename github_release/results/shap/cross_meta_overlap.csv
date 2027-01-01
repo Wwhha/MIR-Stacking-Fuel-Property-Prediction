@@ -1,7 +1,0 @@
-Target,Meta_Pair,Shared_Top15_Count,Shared_Features,Meta1_Shared_Share_of_Top15_pct,Meta2_Shared_Share_of_Top15_pct
-density,GPR_vs_SVR,15,1118 Area; 1169 Area; 1197; 1245; 1342 Area; 1743; 1743 Area; 2677; 2855 Area; 2871; 2871 Area; 2955; 2955 Area; 720; 720 Area,100.0,100.0
-density,GPR_vs_MLP,12,1118 Area; 1169 Area; 1197; 1342 Area; 1743; 1743 Area; 2855 Area; 2871; 2871 Area; 2955; 2955 Area; 720,87.56,90.78
-density,MLP_vs_SVR,12,1118 Area; 1169 Area; 1197; 1342 Area; 1743; 1743 Area; 2855 Area; 2871; 2871 Area; 2955; 2955 Area; 720,90.78,85.53
-PP,GPR_vs_SVR,6,1169; 1197 Area; 1437 Area; 720; 720 Area; 937 Area,71.33,76.71
-PP,GPR_vs_MLP,12,1118; 1169; 1197; 1197 Area; 1743 Area; 2677; 2855; 2955; 720; 720 Area; 937 Area; 964 Area,92.98,92.4
-PP,MLP_vs_SVR,8,1169; 1169 Area; 1197 Area; 1245 Area; 720; 720 Area; 911; 937 Area,80.54,82.68
